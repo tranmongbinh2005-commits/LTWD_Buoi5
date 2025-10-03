@@ -1,0 +1,11 @@
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\obj\Debug\Lab03_02.csproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\obj\Debug\Lab03_02.Properties.Resources.resources
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\obj\Debug\Lab03_02.csproj.GenerateResource.cache
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\obj\Debug\Lab03_02.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\bin\Debug\Lab03_02.exe.config
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\bin\Debug\Lab03_02.exe
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\bin\Debug\Lab03_02.pdb
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\obj\Debug\Lab03_02.exe
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\obj\Debug\Lab03_02.pdb
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\obj\Debug\Lab03_02.exe.config
+C:\Users\ADMIN\source\repos\Lab03_02\Lab03_02\obj\Debug\Lab03_02.FormMain.resources
